@@ -1,0 +1,41 @@
+@import "tailwindcss";
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+  
+  body {
+    @apply antialiased;
+  }
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+  width: 10px;
+}
+
+::-webkit-scrollbar-track {
+  background-color: #f8f9fa;
+}
+
+.dark::-webkit-scrollbar-track {
+  background-color: #141619;
+}
+
+::-webkit-scrollbar-thumb {
+  background-color: #dee2e6;
+  border-radius: 9999px;
+}
+
+.dark::-webkit-scrollbar-thumb {
+  background-color: #343a40;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background-color: #ced4da;
+}
+
+.dark::-webkit-scrollbar-thumb:hover {
+  background-color: #495057;
+}
